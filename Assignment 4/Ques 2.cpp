@@ -25,7 +25,7 @@ public:
     bool isFull() {
         if ((rear + 1) % 100 == front) {
             return true;
-        } else {
+        } else {        
             return false;
         }
     }
